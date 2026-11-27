@@ -1,0 +1,72 @@
+{
+  "items": [
+    {
+      "id": "class-11-foundation",
+      "badge": "Most Popular",
+      "title": "Class 11 Biology — NCERT Concept Foundation",
+      "audience": "Class 11 (CBSE / ISC / State Boards + Early NEET)",
+      "format": "Live Small-Group Online Batch",
+      "schedule": "3 Live Classes / Week + Weekly Doubt Clinic",
+      "duration": "Full Academic Year",
+      "ctaText": "Enquire for Class 11 Batch",
+      "summary": "Build rock-solid Class 11 fundamentals across Diversity, Plant Physiology, Biomolecules, Cell Biology, and Human Physiology — taught at a calm, thorough pace so nothing feels rushed.",
+      "highlights": [
+        "Complete Class 11 NCERT line-by-line decoding with clear diagrams",
+        "Chapter-end NCERT Exemplar + NEET Previous Year Questions (PYQs)",
+        "Handcrafted concept sheets & NCERT confusion-clearing summaries",
+        "Regular chapter assessments with personal feedback from Rekha Ma’am"
+      ]
+    },
+    {
+      "id": "class-12-boards-neet",
+      "badge": "Boards + NEET",
+      "title": "Class 12 Biology — Boards 95%+ & NEET Mastery",
+      "audience": "Class 12 Students (CBSE / ISC & NEET UG)",
+      "format": "Live Interactive Classes + Mock Drills",
+      "schedule": "3 Live Classes / Week + Sunday Practice Tests",
+      "duration": "Full Academic Year",
+      "ctaText": "Enquire for Class 12 Batch",
+      "summary": "Master Genetics, Biotechnology, Human Reproduction, Ecology, and Molecular Basis of Inheritance with dual precision for high-scoring Board answers and fast NEET MCQs.",
+      "highlights": [
+        "High-weightage Class 12 chapters taught with logical cause-and-effect flow",
+        "Board descriptive answer structuring & diagram presentation training",
+        "Assertion-Reason, Statement-Based & Match-the-Column NEET drills",
+        "Pre-board revision marathons & dedicated doubt-resolution sessions"
+      ]
+    },
+    {
+      "id": "neet-biology-sprint",
+      "badge": "NEET Booster",
+      "title": "NEET Biology 340+ NCERT Revision & PYQ Sprint",
+      "audience": "NEET Aspirants & Repeaters",
+      "format": "Intensive Modular Revision + Strategy Coaching",
+      "schedule": "Fast-Track Structured Weekly Plan",
+      "duration": "12-Week Focused Sprint",
+      "ctaText": "Enquire for NEET Sprint",
+      "summary": "Turn Biology into your highest-scoring NEET rank booster. Covers all NCERT Class 11 & 12 units with NTA trap elimination, 15-year PYQ practice, and personalised revision planning.",
+      "highlights": [
+        "One-Shot concept reinforcement across every Class 11 & 12 NCERT unit",
+        "Deep focus on NTA’s Statement-I/II and hidden NCERT diagram traps",
+        "Personalised weekly revision timetable & mistake-notebook system",
+        "Timed 90-question Biology mocks designed to finish in under 45 minutes"
+      ]
+    },
+    {
+      "id": "one-on-one-mentorship",
+      "badge": "Personalised",
+      "title": "1-on-1 Personal Biology Mentorship & Doubt Clearing",
+      "audience": "Students wanting individual pace or backlog recovery",
+      "format": "Private 1-on-1 Live Online Sessions",
+      "schedule": "Flexible Timings (Custom Weekly Plan)",
+      "duration": "Monthly or Chapter-Wise Modules",
+      "ctaText": "Book 1-on-1 Consultation",
+      "summary": "Calm, judgment-free one-on-one guidance with Rekha Chaturvedi for students who find Biology overwhelming, need chapter backlog support, or want custom NEET & Board mentoring.",
+      "highlights": [
+        "Diagnostic session to pinpoint exact conceptual gaps and chapter backlogs",
+        "Tailored teaching pace — slow down on tough chapters, accelerate strong ones",
+        "Custom NCERT study roadmap and exam-day attempt strategy",
+        "Direct WhatsApp doubt follow-up between scheduled classes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+# Pages CMS configuration for Bio Factory — Clear Biology with Rekha (@BioFactory01)
+# Connect this GitHub repository at https://app.pagescms.org so Rekha Ma'am's team can
+# edit announcements, videos, courses, NCERT notes, PDFs, MCQs, testimonials & FAQs visually.
+
+media:
+  - name: images
+    label: Photos & Graphics
+    input: assets/images
+    output: assets/images
+    extensions: [jpg, jpeg, png, webp, svg]
+  - name: pdfs
+    label: NCERT Note PDFs
+    input: assets/pdfs
+    output: assets/pdfs
+    extensions: [pdf]
+
+content:
+  - name: site
+    label: Site Settings & Banner
+    type: file
+    path: content/site.json
+    description: Update the top announcement bar, hero text, portrait photo, channel stats, phone/WhatsApp, or social links.
+    fields:
+      - name: brandName
+        label: Brand Name
+        type: string
+        required: true
+      - name: channelTitle
+        label: Channel Title
+        type: string
+        required: true
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: educatorName
+        label: Educator Name
+        type: string
+        required: true
+      - name: handle
+        label: YouTube Handle
+        type: string
+      - name: youtubeUrl
+        label: YouTube Channel URL
+        type: string
+      - name: youtubeSubscribeUrl
+        label: YouTube Subscribe URL
+        type: string
+      - name: channelId
+        label: YouTube Channel ID (used for auto-sync)
+        type: string
+      - name: phoneDisplay
+        label: Display Phone Number
+        type: string
+      - name: whatsappNumber
+        label: WhatsApp Number (country code + digits, no + or spaces)
+        type: string
+        description: Example 917506055907
+      - name: location
+        label: Location / Teaching Mode
+        type: string
+      - name: instagramUrl
+        label: Instagram URL (optional)
+        type: string
+      - name: telegramUrl
+        label: Telegram Channel URL (optional)
+        type: string
+      - name: formEndpoint
+        label: Optional Formspree / Web3Forms Endpoint URL
+        type: string
+        description: Leave blank to use WhatsApp direct enquiry dispatch only.
+      - name: heroEyebrow
+        label: Home Hero Eyebrow Tag
+        type: string
+      - name: heroHeadline
+        label: Home Hero Main Headline
+        type: string
+      - name: heroSubheadline
+        label: Home Hero Description
+        type: text
+      - name: portraitImage
+        label: Educator Portrait Photo
+        type: image
+        options:
+          media: images
+      - name: announcement
+        label: Top Announcement Banner
+        type: object
+        fields:
+          - name: enabled
+            label: Show Announcement Banner
+            type: boolean
+            default: true
+          - name: badge
+            label: Small Pill Badge
+            type: string
+          - name: text
+            label: Announcement Message
+            type: string
+          - name: ctaLabel
+            label: Button / Link Text
+            type: string
+          - name: ctaUrl
+            label: Link URL (e.g. videos.html or courses.html)
+            type: string
+      - name: stats
+        label: Channel Highlight Stats (4 cards on Home)
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: Highlight Number / Text (e.g. 212+)
+            type: string
+            required: true
+          - name: label
+            label: Label
+            type: string
+            required: true
+
+  - name: videos
+    label: Videos & Daily Shorts
+    type: file
+    path: content/videos.json
+    description: New YouTube uploads sync here automatically each day. You can also add, edit, reorder, or feature any video.
+    fields:
+      - name: items
+        label: Video Catalog
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: YouTube Video ID (11 characters from the URL)
+            type: string
+            required: true
+            description: Example Sz7n0V2gDuU from youtube.com/watch?v=Sz7n0V2gDuU
+          - name: title
+            label: Lesson Title
+            type: string
+            required: true
+          - name: chapter
+            label: NCERT Chapter
+            type: string
+            required: true
+          - name: level
+            label: Class / Target Badge
+            type: string
+            default: Class 11 • NEET
+          - name: type
+            label: Format
+            type: select
+            default: video
+            options:
+              values:
+                - value: video
+                  label: Full / One-Shot Video
+                - value: short
+                  label: Daily Short
+          - name: duration
+            label: Duration (e.g. 10:17 or 0:45)
+            type: string
+          - name: date
+            label: Published Month (e.g. Nov 2026)
+            type: string
+          - name: featured
+            label: Feature on Home Page
+            type: boolean
+            default: false
+          - name: summary
+            label: Short 1–2 Line Summary
+            type: text
+
+  - name: playlists
+    label: NCERT Playlists
+    type: file
+    path: content/playlists.json
+    description: Manage the structured YouTube chapter playlists displayed on Home and Video Library.
+    fields:
+      - name: items
+        label: Playlists
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: YouTube Playlist ID
+            type: string
+            required: true
+          - name: title
+            label: Playlist Title
+            type: string
+            required: true
+          - name: unit
+            label: Class & Unit Tag
+            type: string
+          - name: count
+            label: Video Count Label (e.g. 11 Videos)
+            type: string
+          - name: coverVideoId
+            label: Preview YouTube Video ID
+            type: string
+          - name: description
+            label: Description
+            type: text
+
+  - name: courses
+    label: Courses & Batches
+    type: file
+    path: content/courses.json
+    description: Add or update coaching batches, schedules, highlights, and mentorship programmes.
+    fields:
+      - name: items
+        label: Programmes
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Short Slug ID
+            type: string
+            required: true
+          - name: badge
+            label: Top Badge (e.g. Most Popular, Boards + NEET)
+            type: string
+          - name: title
+            label: Programme Title
+            type: string
+            required: true
+          - name: audience
+            label: Designed For
+            type: string
+          - name: format
+            label: Class Format
+            type: string
+          - name: schedule
+            label: Weekly Schedule
+            type: string
+          - name: duration
+            label: Duration
+            type: string
+          - name: ctaText
+            label: Enquiry Button Text
+            type: string
+          - name: summary
+            label: Programme Overview
+            type: text
+          - name: highlights
+            label: Key Highlights (bullet list)
+            type: string
+            list: true
+
+  - name: resources
+    label: NCERT Notes & PDFs
+    type: file
+    path: content/resources.json
+    description: Manage quick-revision NCERT cheat sheets, trap-busters, and optional downloadable PDFs.
+    fields:
+      - name: items
+        label: Study Sheets
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Short Slug ID
+            type: string
+            required: true
+          - name: title
+            label: Note Title
+            type: string
+            required: true
+          - name: chapter
+            label: NCERT Chapter
+            type: string
+            required: true
+          - name: type
+            label: Resource Type (Cheat Sheet, Concept Note, NCERT Trap Buster)
+            type: string
+          - name: level
+            label: Class & Exam Tag
+            type: string
+          - name: relatedVideoId
+            label: Matching YouTube Video ID (optional)
+            type: string
+          - name: pdfUrl
+            label: Downloadable PDF File (optional)
+            type: file
+            options:
+              media: pdfs
+              extensions: [pdf]
+          - name: summary
+            label: Summary
+            type: text
+          - name: points
+            label: Key Revision Points
+            type: string
+            list: true
+
+  - name: mcqs
+    label: NEET Practice Quiz
+    type: file
+    path: content/mcqs.json
+    description: Add or edit NEET Biology practice questions and NCERT explanations.
+    fields:
+      - name: items
+        label: Quiz Questions
+        type: object
+        list: true
+        fields:
+          - name: chapter
+            label: NCERT Chapter
+            type: string
+            required: true
+          - name: question
+            label: Question Text
+            type: text
+            required: true
+          - name: options
+            label: 4 Answer Options
+            type: string
+            list: true
+            required: true
+          - name: correctIndex
+            label: Correct Option Index (0 = A, 1 = B, 2 = C, 3 = D)
+            type: number
+            required: true
+          - name: explanation
+            label: NCERT Explanation
+            type: text
+            required: true
+
+  - name: community
+    label: Testimonials & FAQs
+    type: file
+    path: content/community.json
+    description: Update student testimonials on Home and Frequently Asked Questions on the Contact page.
+    fields:
+      - name: testimonials
+        label: Student Testimonials
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Student Name
+            type: string
+            required: true
+          - name: role
+            label: Class / Exam Role
+            type: string
+          - name: quote
+            label: Testimonial Quote
+            type: text
+            required: true
+      - name: faqs
+        label: Frequently Asked Questions
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+            required: true
+          - name: a
+            label: Answer
+            type: text
+            required: true

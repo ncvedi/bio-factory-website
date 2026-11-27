@@ -1,0 +1,45 @@
+{
+  "brandName": "Bio Factory",
+  "channelTitle": "Clear Biology with Rekha",
+  "tagline": "Learn | Explore | Grow",
+  "educatorName": "Rekha Chaturvedi",
+  "handle": "@BioFactory01",
+  "youtubeUrl": "https://www.youtube.com/@biofactory01",
+  "youtubeSubscribeUrl": "https://www.youtube.com/@biofactory01?sub_confirmation=1",
+  "channelId": "UCCl3Lk46VtjcnH82yiyEqbg",
+  "phoneDisplay": "+91 75060 55907",
+  "whatsappNumber": "917506055907",
+  "location": "India • Live Online Classes & Pan-India Mentorship",
+  "formEndpoint": "",
+  "announcement": {
+    "enabled": true,
+    "badge": "New Every Wed & Fri",
+    "text": "Fresh NCERT & NEET One-Shot lessons every Wednesday & Friday + Daily Concept-Clearing Shorts on @BioFactory01",
+    "ctaLabel": "Watch Latest",
+    "ctaUrl": "videos.html"
+  },
+  "stats": [
+    {
+      "value": "212+",
+      "label": "Biology Lessons & Shorts"
+    },
+    {
+      "value": "15.8K+",
+      "label": "Student Learning Views"
+    },
+    {
+      "value": "8",
+      "label": "Structured NCERT Playlists"
+    },
+    {
+      "value": "Wed & Fri",
+      "label": "New Videos + Daily Shorts"
+    }
+  ],
+  "heroEyebrow": "Class 11 & 12 Biology • NEET NCERT Mastery",
+  "heroHeadline": "Understand Biology step by step — never memorise blindly.",
+  "heroSubheadline": "Welcome to Clear Biology with Rekha at Bio Factory. Calm teaching, NCERT line-by-line clarity, high-yield One-Shot revisions, and exam-tested NEET strategies designed for students who want Biology to finally make sense.",
+  "portraitImage": "assets/images/rekha-portrait.jpg",
+  "instagramUrl": "",
+  "telegramUrl": ""
+}

@@ -1,0 +1,100 @@
+{
+  "items": [
+    {
+      "chapter": "Kingdom Animalia",
+      "question": "Which structure in Hemichordates was earlier mistaken for a notochord before NCERT placed Hemichordata as a separate phylum under Non-Chordata?",
+      "options": [
+        "Stomochord",
+        "Radula",
+        "Proboscis gland",
+        "Notochordal sheath"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hemichordates possess a rudimentary structure in the collar region called the stomochord — similar in structure to a notochord, but not a true notochord."
+    },
+    {
+      "chapter": "Biomolecules",
+      "question": "Why are lipids found in the acid-insoluble fraction (retentate) during chemical analysis of living tissue despite having molecular weights ≤ 800 Da?",
+      "options": [
+        "They polymerise when mixed with trichloroacetic acid",
+        "Cell membranes break into water-insoluble vesicles that cannot pass into the filtrate",
+        "They bind covalently to cellulose cell walls",
+        "They actually exceed 10,000 Daltons in molecular weight"
+      ],
+      "correctIndex": 1,
+      "explanation": "Upon grinding a tissue, cell membranes disrupt and form water-insoluble lipid vesicles that separate along with the acid-insoluble macromolecular fraction."
+    },
+    {
+      "chapter": "Photosynthesis",
+      "question": "In cyclic photophosphorylation occurring in stroma lamellae membranes, what is the final product?",
+      "options": [
+        "Both ATP and NADPH + H⁺",
+        "Only NADPH + H⁺ and O₂",
+        "Only ATP (no NADPH + H⁺ and no O₂)",
+        "Glucose and O₂ directly"
+      ],
+      "correctIndex": 2,
+      "explanation": "Stroma lamellae lack both Photosystem II and NADP reductase enzyme. Therefore, excited electrons from PS I cycle back and synthesise only ATP."
+    },
+    {
+      "chapter": "Kingdom Plantae",
+      "question": "Which pair of Pteridophyte genera is heterosporous, representing an important evolutionary step toward the seed habit?",
+      "options": [
+        "Equisetum and Lycopodium",
+        "Selaginella and Salvinia",
+        "Dryopteris and Adiantum",
+        "Psilotum and Pteris"
+      ],
+      "correctIndex": 1,
+      "explanation": "Selaginella and Salvinia produce two kinds of spores (macrospores and microspores); retention of the female gametophyte on the parent sporophyte is a precursor to seed habit."
+    },
+    {
+      "chapter": "Kingdom Plantae",
+      "question": "In Rhodophyceae (Red Algae), the stored food Floridean starch is structurally very similar to:",
+      "options": [
+        "Mannitol and Laminarin",
+        "Amylopectin and Glycogen",
+        "Cellulose and Algin",
+        "Chitin and Peptidoglycan"
+      ],
+      "correctIndex": 1,
+      "explanation": "NCERT Class 11 Chapter 3 highlights that Floridean starch in red algae closely resembles amylopectin and glycogen in structure."
+    },
+    {
+      "chapter": "Kingdom Animalia",
+      "question": "Which statement accurately describes the notochord in Urochordata (Ascidia, Salpa, Doliolum)?",
+      "options": [
+        "It persists throughout life from head to tail",
+        "It is present only in the larval tail",
+        "It is replaced by a bony vertebral column in adults",
+        "It is completely absent at all life stages"
+      ],
+      "correctIndex": 1,
+      "explanation": "In Urochordata (Tunicata), the notochord is present only in the larval tail, whereas in Cephalochordata it extends head-to-tail throughout life."
+    },
+    {
+      "chapter": "Biological Classification",
+      "question": "Who discovered viroids (free infectious RNA lacking a protein coat) that cause Potato Spindle Tuber disease?",
+      "options": [
+        "D.J. Ivanowsky",
+        "M.W. Beijerinck",
+        "T.O. Diener",
+        "W.M. Stanley"
+      ],
+      "correctIndex": 2,
+      "explanation": "In 1971, T.O. Diener discovered a new infectious agent smaller than viruses — a free RNA of low molecular weight lacking a protein coat, named viroid."
+    },
+    {
+      "chapter": "Photosynthesis",
+      "question": "Why is the term \"Dark Reaction\" for the biosynthetic phase (Calvin Cycle) considered a misnomer in NCERT?",
+      "options": [
+        "It happens only inside roots where there is no light",
+        "It does not require darkness — it is not directly light-driven, but depends on ATP & NADPH from light reactions",
+        "It releases bright bioluminescence",
+        "It occurs exclusively during cellular respiration at midnight"
+      ],
+      "correctIndex": 1,
+      "explanation": "The biosynthetic phase does not directly depend on light, but it depends on the products of the light reaction (ATP & NADPH) and stops shortly after light becomes unavailable."
+    }
+  ]
+}

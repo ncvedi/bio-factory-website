@@ -1,0 +1,41 @@
+{
+  "testimonials": [
+    {
+      "name": "Ananya Sharma",
+      "role": "NEET Aspirant • Class 12",
+      "quote": "I used to dread Animal Kingdom and Plantae because everyone told me to just mug up examples. Rekha Ma’am’s One-Shot videos finally made the classification flow make logical sense!"
+    },
+    {
+      "name": "Rohan Deshmukh",
+      "role": "Class 11 CBSE Student",
+      "quote": "The calm pace makes such a huge difference. Her Biomolecules and Photosynthesis Z-Scheme explanations cleared doubts I had been stuck on for two months."
+    },
+    {
+      "name": "Priya Nair",
+      "role": "NEET Repeater • Bio Mock 335/360",
+      "quote": "Daily concept-clearing Shorts are my favourite revision ritual. The short on Urochordates vs Hemichordates literally saved me 4 marks in my coaching mock test."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who is Bio Factory — Clear Biology with Rekha designed for?",
+      "a": "Bio Factory is built for Class 11 & Class 12 Biology students (CBSE, ISC & State Boards) and NEET UG aspirants who want calm, step-by-step NCERT concept clarity instead of rushed memorisation."
+    },
+    {
+      "q": "How often are new YouTube lessons published on @BioFactory01?",
+      "a": "New NCERT & NEET One-Shot lessons go live every Wednesday and Friday, paired with Daily Concept-Clearing Shorts so students can strengthen one high-yield concept every single day."
+    },
+    {
+      "q": "How can I join live batches or 1-on-1 mentorship with Rekha Ma’am?",
+      "a": "Submit the enquiry form on the Contact page or click the WhatsApp button to message +91 75060 55907 directly with your class, board/NEET goal, and chapters you want help with."
+    },
+    {
+      "q": "Are all videos and notes aligned with the latest NCERT & NTA NEET syllabus?",
+      "a": "Yes — every One-Shot lecture, confusion-clearing Short, and study cheat sheet follows NCERT Class 11 & 12 Biology line by line with NTA exam-pattern focus."
+    },
+    {
+      "q": "Can students request a specific chapter or confusing NCERT topic?",
+      "a": "Absolutely! Use the Contact & Doubt Request form or message on WhatsApp — student doubts directly inspire upcoming Wednesday/Friday lessons and daily Shorts."
+    }
+  ]
+}

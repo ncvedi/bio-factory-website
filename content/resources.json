@@ -1,0 +1,96 @@
+{
+  "items": [
+    {
+      "id": "algae-table-3-1",
+      "title": "NCERT Table 3.1 Master Sheet: Green, Brown & Red Algae",
+      "chapter": "Kingdom Plantae",
+      "type": "Cheat Sheet",
+      "level": "Class 11 • High-Yield NEET",
+      "relatedVideoId": "TMf_Ltsp2a8",
+      "summary": "Complete side-by-side recall sheet for Chlorophyceae, Phaeophyceae & Rhodophyceae — pigments, stored food, cell wall composition, and flagella.",
+      "points": [
+        "Chlorophyceae (Green): Chl a, b • Stored food: Starch (pyrenoids) • Cell wall: Cellulose • Flagella: 2–8, equal, apical.",
+        "Phaeophyceae (Brown): Chl a, c, fucoxanthin • Stored food: Mannitol & Laminarin • Cell wall: Cellulose + algin • Flagella: 2, unequal, lateral.",
+        "Rhodophyceae (Red): Chl a, d, r-phycoerythrin • Stored food: Floridean starch (like amylopectin & glycogen) • Flagella: Absent!"
+      ],
+      "pdfUrl": ""
+    },
+    {
+      "id": "animal-kingdom-matrix",
+      "title": "Animal Kingdom Phyla Recall Matrix (Porifera → Chordata)",
+      "chapter": "Kingdom Animalia",
+      "type": "Comparison Matrix",
+      "level": "Class 11 • NEET PYQ Core",
+      "relatedVideoId": "ehSQzjj0W0Q",
+      "summary": "Every major phylum mapped by its signature NCERT organ system, symmetry, coelom status, and exam-tested exceptions.",
+      "points": [
+        "Porifera: Water canal system + Choanocytes (cellular level, mostly asymmetrical).",
+        "Cnidaria: Cnidoblasts + Metagenesis (Obelia) • Ctenophora: 8 ciliated comb plates + Bioluminescence (exclusively marine).",
+        "Platyhelminthes: Flame cells (acoelomate) • Aschelminthes: Pseudocoelom + Muscular pharynx.",
+        "Annelida: True metamerism + Nephridia • Arthropoda: Malpighian tubules + Chitinous exoskeleton.",
+        "Echinodermata: Water vascular system (adult radial, larva bilateral) • Hemichordata: Stomochord (Non-chordate!)."
+      ],
+      "pdfUrl": ""
+    },
+    {
+      "id": "z-scheme-photophosphorylation",
+      "title": "Z-Scheme & Cyclic vs Non-Cyclic Photophosphorylation",
+      "chapter": "Photosynthesis",
+      "type": "Concept Note",
+      "level": "Class 11 • Plant Physiology",
+      "relatedVideoId": "qUKcCV151Wc",
+      "summary": "Distinguish PS II (P680) vs PS I (P700), inner thylakoid water splitting, and exact ATP/NADPH outputs without confusion.",
+      "points": [
+        "Non-cyclic (Z-scheme): Uses both PS II & PS I, splits H₂O on the inner thylakoid membrane, evolves O₂, produces both ATP and NADPH + H⁺.",
+        "Cyclic photophosphorylation: Occurs in stroma lamellae (lacks PS II & NADP reductase), involves only PS I, produces ONLY ATP and no O₂.",
+        "Proton gradient inside the thylakoid lumen drives ATP synthesis through CF₀–CF₁ ATP synthase (chemiosmotic hypothesis)."
+      ],
+      "pdfUrl": ""
+    },
+    {
+      "id": "biomolecules-lipid-trap",
+      "title": "Biomolecules: Why Lipids End Up in the Acid-Insoluble Fraction",
+      "chapter": "Biomolecules",
+      "type": "NCERT Trap Buster",
+      "level": "Class 11 • NEET Favorite",
+      "relatedVideoId": "ncuZxtfQBxE",
+      "summary": "Clears the #1 Biomolecules NCERT question: lipids have MW ≤ 800 Da, yet appear in the retentate alongside macromolecules.",
+      "points": [
+        "Grinding living tissue in Cl₃CCOOH separates Filtrate (acid-soluble pool, 18–800 Da) and Retentate (acid-insoluble fraction).",
+        "Lipids are NOT strictly macromolecules, but when cells are ground, membrane lipids form water-insoluble vesicles that stay in the retentate.",
+        "Most abundant protein in animal world: Collagen • Most abundant protein in whole biosphere: RuBisCO."
+      ],
+      "pdfUrl": ""
+    },
+    {
+      "id": "protochordates-vs-hemichordata",
+      "title": "Urochordata vs Cephalochordata vs Hemichordata",
+      "chapter": "Kingdom Animalia",
+      "type": "NCERT Trap Buster",
+      "level": "Class 11 • High-Yield NEET",
+      "relatedVideoId": "kTTri1EZUXk",
+      "summary": "A 2-minute precision sheet separating Protochordates from Hemichordata so you never mix up notochord vs stomochord again.",
+      "points": [
+        "Hemichordata: Non-chordate phylum; has a rudimentary stomochord in the collar region (NOT a true notochord). Examples: Balanoglossus, Saccoglossus.",
+        "Urochordata (Tunicata): Notochord present ONLY in the larval tail. Examples: Ascidia, Salpa, Doliolum.",
+        "Cephalochordata: Notochord extends from head to tail and persists throughout life. Example: Branchiostoma (Amphioxus / Lancelet)."
+      ],
+      "pdfUrl": ""
+    },
+    {
+      "id": "seed-habit-roadmap",
+      "title": "Bryophytes → Pteridophytes → Gymnosperms: Seed Habit Roadmap",
+      "chapter": "Kingdom Plantae",
+      "type": "Concept Note",
+      "level": "Class 11 • Botany",
+      "relatedVideoId": "bWkA9DXaGxM",
+      "summary": "Trace how plant life cycles evolve from dominant gametophytes to vascular sporophytes, heterospory, and naked seeds.",
+      "points": [
+        "Bryophytes: Dominant independent haploid gametophyte; sporophyte attached to and dependent on gametophyte; no true vascular tissue.",
+        "Pteridophytes: First terrestrial vascular plants (xylem & phloem); dominant diploid sporophyte; Selaginella & Salvinia are heterosporous (precursor to seed habit).",
+        "Gymnosperms: Naked ovules (no ovary wall → no fruit); haploid endosperm formed BEFORE fertilisation; all are heterosporous."
+      ],
+      "pdfUrl": ""
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+name: Sync Latest YouTube Uploads (@BioFactory01)
+
+on:
+  schedule:
+    # Runs every day at 08:00 UTC (1:30 PM IST)
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-youtube:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest uploads from @BioFactory01 RSS feed
+        run: python3 scripts/sync_youtube.py --write
+
+      - name: Commit new videos if found
+        run: |
+          if [ -n "$(git status --porcelain content/videos.json)" ]; then
+            git config user.name "Bio Factory YouTube Sync"
+            git config user.email "actions@github.com"
+            git add content/videos.json
+            git commit -m "chore: sync latest YouTube uploads from @BioFactory01"
+            git push
+          else
+            echo "No new YouTube uploads to commit."
+          fi
