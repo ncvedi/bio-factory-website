@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "id": "DmeGkw_jruk",
+      "title": "One shot dark reaction",
+      "chapter": "Photosynthesis",
+      "level": "Class 11 • NEET",
+      "type": "video",
+      "duration": "Lesson",
+      "date": "Dec 2026",
+      "featured": true,
+      "summary": "New upload from Clear Biology with Rekha (@BioFactory01) covering Photosynthesis."
+    },
+    {
+      "id": "WW4w40E15nU",
+      "title": "15 December 2026",
+      "chapter": "NCERT Biology",
+      "level": "Daily Short",
+      "type": "short",
+      "duration": "Short",
+      "date": "Dec 2026",
+      "featured": false,
+      "summary": "New upload from Clear Biology with Rekha (@BioFactory01) covering NCERT Biology."
+    },
+    {
       "id": "fWcbN_JbkgI",
       "title": "Different types of insect mouth parts",
       "chapter": "NCERT Biology",
